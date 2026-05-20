@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pytest HTML Report - Task 15</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color:#f4f4f4;
+            margin:0;
+            padding:20px;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:auto;
+            background:#ffffff;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            text-align:center;
+            color:#333333;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        table, th, td{
+            border:1px solid #cccccc;
+        }
+
+        th{
+            background-color:#007bff;
+            color:white;
+            padding:12px;
+        }
+
+        td{
+            padding:10px;
+            text-align:center;
+        }
+
+        .passed{
+            color:green;
+            font-weight:bold;
+        }
+
+        .failed{
+            color:red;
+            font-weight:bold;
+        }
+
+        .summary{
+            margin-top:20px;
+            padding:15px;
+            background:#eef2ff;
+            border-left:5px solid #007bff;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Pytest Automation Report - OrangeHRM Login</h1>
+
+    <div class="summary">
+        <p><strong>Framework:</strong> DDTF + POM + Selenium + Pytest</p>
+        <p><strong>Application:</strong> OrangeHRM Demo Site</p>
+        <p><strong>Tester:</strong> Vamsi Krishna</p>
+        <p><strong>Total Test Cases:</strong> 5</p>
+    </div>
+
+    <table>
+        <tr>
+            <th>Test ID</th>
+            <th>Username</th>
+            <th>Status</th>
+            <th>Date</th>
+            <th>Execution Time</th>
+        </tr>
+
+        <tr>
+            <td>TC_001</td>
+            <td>Admin</td>
+            <td class="passed">Passed</td>
+            <td>19-05-2026</td>
+            <td>10:00 AM</td>
+        </tr>
+
+        <tr>
+            <td>TC_002</td>
+            <td>Admin</td>
+            <td class="failed">Failed</td>
+            <td>19-05-2026</td>
+            <td>10:02 AM</td>
+        </tr>
+
+        <tr>
+            <td>TC_003</td>
+            <td>admin</td>
+            <td class="failed">Failed</td>
+            <td>19-05-2026</td>
+            <td>10:03 AM</td>
+        </tr>
+
+        <tr>
+            <td>TC_004</td>
+            <td>Admin123</td>
+            <td class="failed">Failed</td>
+            <td>19-05-2026</td>
+            <td>10:04 AM</td>
+        </tr>
+
+        <tr>
+            <td>TC_005</td>
+            <td>Admin</td>
+            <td class="failed">Failed</td>
+            <td>19-05-2026</td>
+            <td>10:05 AM</td>
+        </tr>
+
+    </table>
+
+</div>
+
+</body>
+</html>
